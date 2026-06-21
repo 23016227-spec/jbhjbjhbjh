@@ -1,0 +1,755 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="zh-CN"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1">&lt;title&gt;汉语语法练习题 · 第六章&lt;/title&gt;</p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--bg: #F7F5F0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--surface: #FFFFFF;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--border: #E2DED7;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--border-soft: #EDE9E2;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--text-primary: #1A1714;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--text-secondary: #6B6560;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--text-hint: #A09890;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--accent: #3D5A80;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--accent-light: #EBF0F7;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--accent-mid: #B8CCE4;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--green: #2D6A4F;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--green-light: #E8F5EE;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--red: #A0341E;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--red-light: #FCEEE9;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--amber: #7A5C1E;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--amber-light: #FDF4E3;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--tag-bg: #EBF0F7;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--tag-text: #2A4A70;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--bg);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-primary);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Noto Serif SC', 'Source Han Serif SC', 'SimSun', Georgia, serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.75;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── 版式 ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.page {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>max-width: 760px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 3rem 1.5rem 5rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── 页眉 ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.masthead {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-bottom: 2px solid var(--text-primary);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding-bottom: 1.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.masthead-label {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: .18em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-hint);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Helvetica Neue', Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: .4rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.masthead h1 {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 26px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: .02em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.25;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.masthead h1 span {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--accent);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.masthead-sub {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: .5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-secondary);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Helvetica Neue', Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── 计分条 ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.scoreboard {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>grid-template-columns: repeat(4, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.score-cell {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--surface);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: .75rem 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.score-label {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: .1em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-hint);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Helvetica Neue', Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 3px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.score-val {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Helvetica Neue', Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.sv-blue { color: var(--accent); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.sv-green { color: var(--green); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.sv-red { color: var(--red); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.sv-amber { color: var(--amber); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── 进度条 ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.progress-track {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height: 3px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--border-soft);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.progress-fill {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--accent);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: width .5s ease;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── 筛选栏 ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.filter-strip {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 1.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.filter-label {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-hint);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Helvetica Neue', Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.chip {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 4px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--surface);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-secondary);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Helvetica Neue', Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: all .15s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.chip:hover { border-color: var(--accent-mid); color: var(--accent); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.chip.active {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--accent);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-color: var(--accent);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── 题卡 ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.q-card {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--surface);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 1.5rem 1.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 1.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: box-shadow .2s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.q-header {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items: flex-start;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.q-num {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-hint);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Helvetica Neue', Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex-shrink: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.q-tags {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content: flex-end;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.tag {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 2px 10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--tag-bg);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--tag-text);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Helvetica Neue', Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: .03em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.q-text {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.65;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 1.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-primary);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.q-text em {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-style: normal;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--accent);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-bottom: 1.5px solid var(--accent-mid);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── 选项 ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.options {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 1.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.opt {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items: flex-start;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: .65rem 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--bg);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 14.5px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-primary);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Noto Serif SC', 'SimSun', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.6;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: all .15s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.opt:hover:not(:disabled) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--accent-light);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-color: var(--accent-mid);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.opt-letter {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Helvetica Neue', Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-hint);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>min-width: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.opt.correct {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--green-light);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-color: #A8D5BE;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--green);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.opt.correct .opt-letter { color: var(--green); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.opt.wrong {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--red-light);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-color: #F0B8A8;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--red);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.opt.wrong .opt-letter { color: var(--red); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.opt.reveal {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--green-light);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-color: #A8D5BE;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--green);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity: .65;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.opt:disabled { cursor: default; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── 解析 ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.explain {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--amber-light);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-left: 3px solid #D4A017;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 0 8px 8px 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: .9rem 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 13.5px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-primary);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.75;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.explain.show { display: block; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.explain strong { color: var(--accent); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.explain .zh { font-style: italic; color: var(--text-secondary); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── 导航按钮 ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-row {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.btn {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: .45rem .9rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 13px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--surface);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-primary);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Helvetica Neue', Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: all .15s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.btn:hover:not(:disabled) { background: var(--bg); border-color: var(--accent-mid); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.btn:disabled { opacity: .35; cursor: default; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.btn-primary {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--accent);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-color: var(--accent);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.btn-primary:hover:not(:disabled) { opacity: .88; background: var(--accent); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── 结果页 ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.result-screen {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 3rem 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--surface);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.result-screen.show { display: block; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.result-title {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 13px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: .15em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-hint);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Helvetica Neue', Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: .75rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.result-score {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 64px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Helvetica Neue', Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: -.02em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: .5rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.result-detail {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-secondary);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Helvetica Neue', Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.result-msg {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-primary);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ── 题目索引 ── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.q-index {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 1rem 1.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--surface);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.q-dot {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 0.5px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 11px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Helvetica Neue', Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--text-secondary);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--bg);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: all .15s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.q-dot:hover { border-color: var(--accent); color: var(--accent); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.q-dot.current { background: var(--accent); color: #fff; border-color: var(--accent); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.q-dot.done-ok { background: var(--green-light); border-color: #A8D5BE; color: var(--green); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.q-dot.done-no { background: var(--red-light); border-color: #F0B8A8; color: var(--red); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>@media (max-width: 600px) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.page { padding: 1.5rem 1rem 4rem; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.scoreboard { grid-template-columns: repeat(2, 1fr); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.masthead h1 { font-size: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.q-card { padding: 1.1rem 1.1rem; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1">&lt;div class="page"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="masthead"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="masthead-label"&gt;现代汉语语法练习&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;第六章 &lt;span&gt;句子与句子成分&lt;/span&gt;&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="masthead-sub"&gt;补语·宾语·主语·谓语·定语·状语·句子分析 共 20 题&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="scoreboard"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="score-cell"&gt;&lt;div class="score-label"&gt;当前题&lt;/div&gt;&lt;div class="score-val sv-blue" id="cur-q"&gt;1 / 20&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="score-cell"&gt;&lt;div class="score-label"&gt;答对&lt;/div&gt;&lt;div class="score-val sv-green" id="s-ok"&gt;0&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="score-cell"&gt;&lt;div class="score-label"&gt;答错&lt;/div&gt;&lt;div class="score-val sv-red" id="s-no"&gt;0&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="score-cell"&gt;&lt;div class="score-label"&gt;正确率&lt;/div&gt;&lt;div class="score-val sv-amber" id="s-pct"&gt;—&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="progress-track"&gt;&lt;div class="progress-fill" id="prog" style="width:5%"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="filter-strip"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;span class="filter-label"&gt;按知识点筛选：&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="chip active" onclick="setFilter('all',this)"&gt;全部&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="chip" onclick="setFilter('buyu',this)"&gt;补语&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="chip" onclick="setFilter('zhuyu',this)"&gt;主语 / 谓语&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="chip" onclick="setFilter('bingo',this)"&gt;宾语&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="chip" onclick="setFilter('dingzhuang',this)"&gt;定语 / 状语&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="chip" onclick="setFilter('fenxi',this)"&gt;句子分析&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="q-index" id="q-index"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div id="quiz-area"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="result-screen" id="result-screen"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="result-title"&gt;练习结束&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="result-score" id="res-score"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="result-detail" id="res-detail"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="result-msg" id="res-msg"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn btn-primary" onclick="restart()"&gt;重新练习&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn" onclick="reviewWrong()"&gt;只看错题&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">const ALL = [</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'buyu',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '补语类型',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '句子"他跑得很快"中，"很快"是什么句子成分？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: ['状语', '补语', '宾语', '定语'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 1,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '&lt;strong&gt;补语（程度补语）&lt;/strong&gt;。"很快"位于动词"跑"和"得"之后，说明动作的程度。公式：动词 + 得 + 补语。注意：状语在动词&lt;em&gt;前面&lt;/em&gt;，补语在动词&lt;em&gt;后面&lt;/em&gt;。'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'buyu',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '趋向补语',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '下列哪个句子含有&lt;em&gt;趋向补语&lt;/em&gt;？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: ['他写完了作业。', '他跑进来了。', '他打得很好。', '他在教室里学习。'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 1,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '"跑&lt;strong&gt;进来&lt;/strong&gt;了"中，"进来"是趋向补语，说明动作的方向。简单趋向补语：上、下、进、出、回、过、起；复合趋向补语：进来、出去、回来、上去、下来……'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'buyu',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '情态补语',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '"她高兴得跳起来了"，"跳起来了"属于哪种补语？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: ['结果补语', '趋向补语', '情态（程度）补语', '动量补语'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 2,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '&lt;strong&gt;情态补语&lt;/strong&gt;（也称程度补语）。结构：形容词 + 得 + 小句，描绘达到某种程度时的状态。"高兴得跳起来" = 高兴到了跳起来的程度。'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'buyu',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '时量补语',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '"他学了三年汉语"，"三年"是什么成分？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: ['宾语', '时量补语', '状语', '动量补语'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 1,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '"三年"是&lt;strong&gt;时量补语&lt;/strong&gt;，表示动作持续的时间长度。区分：&lt;br&gt;• 时量补语——时间长度（三年、两个月）&lt;br&gt;• 动量补语——动作次数（三次、两遍）'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'buyu',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '补语的否定',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '"他跑得很快"的正确否定形式是哪个？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: ['他不跑得很快。', '他跑不很快。', '他跑得不快。', '他没跑得很快。'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 2,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '带"得"的补语否定时，把&lt;strong&gt;不&lt;/strong&gt;放在"得"后、补语前：动词 + 得 + 不 + 补语。例：跑得&lt;strong&gt;不&lt;/strong&gt;快、写得&lt;strong&gt;不&lt;/strong&gt;好、说得&lt;strong&gt;不&lt;/strong&gt;清楚。'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'buyu',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '补语与宾语的语序',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '动词后既有结果补语又有宾语时，正确语序是哪个？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: ['动词 + 宾语 + 结果补语', '动词 + 结果补语 + 宾语', '宾语 + 动词 + 结果补语', '结果补语 + 动词 + 宾语'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 1,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '正确顺序：&lt;strong&gt;动词 + 结果补语 + 宾语&lt;/strong&gt;。例：写&lt;strong&gt;完&lt;/strong&gt;（补）作业（宾）/ 洗&lt;strong&gt;干净&lt;/strong&gt;（补）衣服（宾）/ 吃&lt;strong&gt;完&lt;/strong&gt;（补）饭（宾）。补语紧跟动词，宾语在最后。'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'buyu',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '结果补语 vs 趋向补语',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '下列哪个句子含有&lt;em&gt;结果补语&lt;/em&gt;（非趋向补语）？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: ['他走出去了。', '他写完了。', '他跑回来了。', '他拿出来一本书。'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 1,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '"写&lt;strong&gt;完&lt;/strong&gt;了"——"完"是结果补语，表示动作的结果或完成状态。常见结果补语：完、好、成、坏、错、对、住、开、到、会、懂。而"出去、回来、出来"都是趋向补语。'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'buyu',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '动量补语',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '"他打了他三次"中，"三次"是什么补语？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: ['时量补语', '动量补语', '程度补语', '结果补语'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 1,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '"三次"是&lt;strong&gt;动量补语&lt;/strong&gt;，表示动作发生的次数。与时量补语区分：&lt;br&gt;• 动量补语：次、遍、回、趟（次数）&lt;br&gt;• 时量补语：年、月、天、小时（时间长度）'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'zhuyu',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '主语的类型',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '"认真学习是每个学生的本分"，主语是什么？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: ['认真', '学习', '认真学习', '每个学生'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 2,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '主语是&lt;strong&gt;认真学习&lt;/strong&gt;——一个状中词组（动词性短语）充当主语。汉语允许动词短语、形容词短语、主谓短语等充当主语，并不限于名词。'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'zhuyu',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '谓语的类型',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '下列关于谓语的说法，哪个&lt;em&gt;不正确&lt;/em&gt;？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: ['动词词组可以作谓语。', '形容词词组可以作谓语。', '单独的名词可以自由地作谓语。', '名词性词组在特定句型中可以作谓语。'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 2,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '&lt;strong&gt;单独的名词不能自由作谓语&lt;/strong&gt;。能作谓语的主要是动词（词组）和形容词（词组）。名词性词组在特定口语句型中可以作谓语，如"一人一个房间"，但这属于特殊用法。'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'zhuyu',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '主语的省略',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '汉语在什么情况下可以省略主语？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: ['任何时候都可以省略。', '只能在书面语中省略。', '在语境中所指对象明确时可以省略。', '汉语不允许省略主语。'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 2,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '汉语&lt;strong&gt;经常省略主语&lt;/strong&gt;。只要在具体的语言环境中所陈述的对象是清楚的，就可以省略。例："她叫王芳，（她）今年三十岁，（她）多次获奖。"'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'bingo',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '动词性宾语',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '"他们可以自己完成任务"中，"完成任务"充当什么成分？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: ['宾语（名词性）', '宾语（动词性）', '补语', '状语'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 1,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '"完成任务"是&lt;strong&gt;动词性宾语&lt;/strong&gt;。它是"可以"的宾语，但本身是一个动词短语，而非名词。汉语的宾语可以是名词性、动词性或形容词性的。'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'bingo',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '宾语的语义关系',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '"吃食堂"中，"吃"与"食堂"的语义关系是什么？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: ['动作——受事', '动作——处所', '动作——工具', '动作——结果'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 1,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '"食堂"是吃饭的&lt;strong&gt;处所&lt;/strong&gt;，不是被吃的东西。属于&lt;strong&gt;动作——处所&lt;/strong&gt;关系，是一种固定说法。类似：跑北京、住楼房。对比：吃大碗（动作——工具）。'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'bingo',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '宾语的语义关系',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '"挖坑"与"挖土"的语义关系有何不同？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: [</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'两者都是动作——受事。',</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'"挖坑"是动作——结果，"挖土"是动作——受事。',</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'"挖坑"是动作——受事，"挖土"是动作——结果。',</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'两者都是动作——结果。'</p>
+<p class="p1"><span class="Apple-converted-space">    </span>],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 1,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '&lt;strong&gt;挖坑&lt;/strong&gt;：坑是挖的&lt;strong&gt;结果&lt;/strong&gt;（动作——结果）。验证：可以说"挖&lt;em&gt;成&lt;/em&gt;坑"✓。&lt;br&gt;&lt;strong&gt;挖土&lt;/strong&gt;：土是被挖的对象（动作——受事）。验证："挖&lt;em&gt;成&lt;/em&gt;土"✗。'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'bingo',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '双宾语',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '"朋友送了我一份礼物"，哪个是间接宾语（近宾语）？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: ['朋友', '我', '一份礼物', '送'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 1,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '&lt;strong&gt;我&lt;/strong&gt;是间接宾语（近宾语），&lt;strong&gt;一份礼物&lt;/strong&gt;是直接宾语（远宾语）。结构：动词 + 间接宾语 + 直接宾语。常见双宾动词：送、给、交、借、还、问、教。'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'dingzhuang',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '状语',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '"[在教室里]学习"中，"在教室里"是什么成分？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: ['定语', '状语', '补语', '宾语'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 1,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '"在教室里"是&lt;strong&gt;介词词组充当状语&lt;/strong&gt;，位于动词"学习"前，说明动作发生的地点。区别：同一个介词词组若位于动词&lt;em&gt;后面&lt;/em&gt;（如：他生&lt;在上海&gt;），则是补语。'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'dingzhuang',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '定语与"的"',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '下列哪种情况的定语必须加"的"？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: [</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'单音节形容词作定语时（如：红花）',</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'代词"我/你/他"作定语时',</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'词组（短语）作定语时',</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'任何情况都不需要"的"'</p>
+<p class="p1"><span class="Apple-converted-space">    </span>],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 2,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '&lt;strong&gt;词组作定语时必须加"的"&lt;/strong&gt;。例：（关于鲁迅）&lt;em&gt;的&lt;/em&gt;书、（对这次考试）&lt;em&gt;的&lt;/em&gt;意见。单音节形容词通常不加"的"（红花、好人）；双音节形容词一般加"的"（美丽的花）。'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'dingzhuang',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '状语的构成',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '下列哪些成分可以充当状语？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: [</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'只有副词',</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'只有介词词组',</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'只有形容词',</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'副词、介词词组、时间名词、形容词词组等均可'</p>
+<p class="p1"><span class="Apple-converted-space">    </span>],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 3,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '汉语状语成分非常丰富：&lt;strong&gt;副词&lt;/strong&gt;（已经、非常）、&lt;strong&gt;介词词组&lt;/strong&gt;（在黑板上、从北京）、&lt;strong&gt;时间名词&lt;/strong&gt;（昨天、明天）、&lt;strong&gt;形容词词组&lt;/strong&gt;（认真地、迅速地）等都可以充当状语。'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'fenxi',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '平面分析法',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '"（我的）叔叔‖[昨天][给我]寄＜来＞（一个）包裹"中，"＜来＞"表示什么？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: ['状语', '宾语', '补语', '定语'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 2,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '符号"＜ ＞"表示&lt;strong&gt;补语&lt;/strong&gt;。"来"是趋向补语。平面分析法符号：（ ）=定语，〔 〕=状语，＜ ＞=补语，___=谓语动词，～～～=宾语。句子主干：叔叔——寄——包裹。'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},</p>
+<p class="p1"><span class="Apple-converted-space">  </span>{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tag: 'fenxi',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>topic: '句子主干',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>q: '"勤奋的同学们安静地坐在教室里复习功课"的句子&lt;em&gt;主干&lt;/em&gt;是什么？',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opts: [</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'同学们——复习——功课',</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'同学们——安静——坐——复习——功课',</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'同学们——坐在教室里——复习功课',</p>
+<p class="p1"><span class="Apple-converted-space">      </span>'勤奋的同学们——复习功课'</p>
+<p class="p1"><span class="Apple-converted-space">    </span>],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ans: 0,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>exp: '主干 = 去掉所有定语、状语、补语后剩余的核心成分。完整分析：（勤奋的）同学们 [安静地] [坐＜在教室里＞] 复习 （功课）。主干：&lt;strong&gt;同学们——复习——功课&lt;/strong&gt;。'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">];</p>
+<p class="p2"><br></p>
+<p class="p1">let pool = [...ALL];</p>
+<p class="p1">let current = 0, okCount = 0, noCount = 0;</p>
+<p class="p1">let answered = new Array(ALL.length).fill(undefined);</p>
+<p class="p1">let activeFilter = 'all';</p>
+<p class="p1">let wrongOnly = false;</p>
+<p class="p2"><br></p>
+<p class="p1">function setFilter(f, el) {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>activeFilter = f;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>wrongOnly = false;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.querySelectorAll('.chip').forEach(b =&gt; b.classList.remove('active'));</p>
+<p class="p1"><span class="Apple-converted-space">  </span>el.classList.add('active');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>rebuildPool();</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function rebuildPool() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (wrongOnly) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>pool = ALL.filter((q, i) =&gt; answered[i] !== undefined &amp;&amp; answered[i] !== q.ans);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>pool = activeFilter === 'all' ? [...ALL] : ALL.filter(q =&gt; q.tag === activeFilter);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>current = 0; okCount = 0; noCount = 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>answered = new Array(ALL.length).fill(undefined);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('result-screen').classList.remove('show');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>renderIndex();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>render();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>updateScore();</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function reviewWrong() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>wrongOnly = true;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>rebuildPool();</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function restart() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>wrongOnly = false;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>activeFilter = 'all';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.querySelectorAll('.chip').forEach(b =&gt; b.classList.remove('active'));</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.querySelector('.chip').classList.add('active');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>rebuildPool();</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function renderIndex() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const el = document.getElementById('q-index');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>el.innerHTML = pool.map((q, i) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let cls = 'q-dot';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (i === current) cls += ' current';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>else if (answered[i] !== undefined) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cls += answered[i] === pool[i].ans ? ' done-ok' : ' done-no';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>return `&lt;button class="${cls}" onclick="jumpTo(${i})"&gt;${i + 1}&lt;/button&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}).join('');</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function jumpTo(i) {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>current = i;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>renderIndex();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>render();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>updateScore();</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function render() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const area = document.getElementById('quiz-area');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (current &gt;= pool.length) { area.innerHTML = ''; showResult(); return; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const q = pool[current];</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const done = answered[current] !== undefined;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>area.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="q-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="q-num"&gt;第 ${current + 1} 题 / 共 ${pool.length} 题&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="q-tags"&gt;&lt;span class="tag"&gt;${q.topic}&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q-text"&gt;${q.q}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="options"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>${q.opts.map((o, i) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>let cls = 'opt';</p>
+<p class="p1"><span class="Apple-converted-space">          </span>if (done) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (i === q.ans) cls += ' correct';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>else if (i === answered[current] &amp;&amp; i !== q.ans) cls += ' wrong';</p>
+<p class="p1"><span class="Apple-converted-space">          </span>}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>return `&lt;button class="${cls}" ${done ? 'disabled' : ''} onclick="choose(${i})"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="opt-letter"&gt;${String.fromCharCode(65 + i)}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span&gt;${o}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/button&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}).join('')}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="explain ${done ? 'show' : ''}"&gt;📝 ${q.exp}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="nav-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="btn" onclick="goPrev()" ${current === 0 ? 'disabled' : ''}&gt;← 上一题&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="btn" onclick="goNext()" ${current &gt;= pool.length - 1 ? 'disabled' : ''}&gt;下一题 →&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>${current === pool.length - 1 ? '&lt;button class="btn btn-primary" onclick="showResult()"&gt;查看结果&lt;/button&gt;' : ''}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;`;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function choose(i) {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (answered[current] !== undefined) return;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>answered[current] = i;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (i === pool[current].ans) okCount++; else noCount++;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>updateScore();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>renderIndex();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>render();</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function goPrev() { if (current &gt; 0) { current--; renderIndex(); render(); updateScore(); } }</p>
+<p class="p1">function goNext() { if (current &lt; pool.length - 1) { current++; renderIndex(); render(); updateScore(); } }</p>
+<p class="p2"><br></p>
+<p class="p1">function updateScore() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const done = answered.filter(a =&gt; a !== undefined).length;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('cur-q').textContent = `${current + 1} / ${pool.length}`;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('s-ok').textContent = okCount;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('s-no').textContent = noCount;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('s-pct').textContent = done ? Math.round(okCount / done * 100) + '%' : '—';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('prog').style.width = Math.round((current + 1) / pool.length * 100) + '%';</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function showResult() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('quiz-area').innerHTML = '';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const rs = document.getElementById('result-screen');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>rs.classList.add('show');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const done = answered.filter(a =&gt; a !== undefined).length;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const pct = done ? Math.round(okCount / done * 100) : 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const sc = document.getElementById('res-score');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>sc.textContent = pct + '%';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>sc.style.color = pct &gt;= 85 ? '#2D6A4F' : pct &gt;= 65 ? '#7A5C1E' : '#A0341E';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('res-detail').textContent = `答对 ${okCount} 题 / 共回答 ${done} 题`;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const msgs = ['继续加油，多复习几遍！', '有进步，巩固薄弱知识点！', '不错！基础比较扎实。', '优秀！语法掌握很好！'];</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('res-msg').textContent = msgs[pct &gt;= 85 ? 3 : pct &gt;= 70 ? 2 : pct &gt;= 50 ? 1 : 0];</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">renderIndex();</p>
+<p class="p1">render();</p>
+<p class="p1">updateScore();</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
